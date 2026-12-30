@@ -1,0 +1,8 @@
+{
+  "name": "@nuxt-layers/time_attendance",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nuxt layer / capability module for time_attendance",
+  "license": "UNLICENSED"
+}
